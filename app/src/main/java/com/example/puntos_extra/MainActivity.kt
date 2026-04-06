@@ -67,7 +67,7 @@ fun ComposeTutorialApp() {
     }
 }
 
-// 2. TRABAJO: All tasks completed 
+// 2. TRABAJO: All tasks completed
 @Composable
 fun TaskCompletedApp() {
     Column(
